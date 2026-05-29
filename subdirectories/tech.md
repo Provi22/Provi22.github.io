@@ -30,7 +30,7 @@ These are useful tools that I've found online, they don't necessarily have to do
 
 - <a href="https://acer.com/us-en/support/product-support/" target="_blank" rel="noopener noreferrer">Acer product support</a>
 
-- <a href="https://neapay.com/online-tools/credit-card-number-generator-validator.html" target="_blank" rel="noopener noreferrer">CC Generator and validator</a>
+- <a href="https://www.biosbug.com/" target="_blank" rel="noopener noreferrer">Laptop BIOS unlocker</a>
 
 ---
 

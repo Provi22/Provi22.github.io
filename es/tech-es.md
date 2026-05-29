@@ -30,7 +30,7 @@ Estas son herramientas útiles que he encontrado en línea, no necesariamente re
 
 - <a href="https://acer.com/us-en/support/product-support/" target="_blank" rel="noopener noreferrer">Soporte de productos Acer</a>
 
-- <a href="https://neapay.com/online-tools/credit-card-number-generator-validator.html" target="_blank" rel="noopener noreferrer">Generador y validador de Tarjetas de Crédito</a>
+- <a href="https://www.biosbug.com/" target="_blank" rel="noopener noreferrer">Desbloqueador de BIOS de portátil</a>
 
 ---
 
